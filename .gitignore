@@ -1,0 +1,7 @@
+# dataset (download from Kaggle, see README) and caches
+data/
+# virtual env, model weights, notebook/python caches
+.venv/
+checkpoints/
+.ipynb_checkpoints/
+__pycache__/
