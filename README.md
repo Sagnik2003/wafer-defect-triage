@@ -65,7 +65,7 @@ The notebook also includes:
 3. **Run** `wafer_defect_classification.ipynb` from top to bottom.
    - The first cell sets `CUDA_VISIBLE_DEVICES`. Use `"0"` on a single-GPU machine.
    - Preprocessed arrays are cached in `data/processed/`, so later runs skip the resize step.
-   - Model weights are written to `checkpoints/`.
+   - Model weights are written to `checkpoints/`. Trained weights are included, so you can load them with `torch.load` instead of retraining.
 
 `LSWMD.pkl` is a Python 2 pickle. Before loading it, the notebook scans the pickle opcodes to check that it only references pandas, numpy and builtins. It then loads the file with pandas' compatibility unpickler.
 
@@ -75,7 +75,7 @@ wafer_defect_classification.ipynb   # the full project, with outputs
 figures/                            # all plots saved by the notebook, plus results.csv
 requirements.txt
 data/          (not tracked)        # raw pickle and preprocessed caches
-checkpoints/   (not tracked)        # trained weights
+checkpoints/                        # trained weights (CNN, ViT, leaky CNN), ~11 MB each
 ```
 
 ## Reference
